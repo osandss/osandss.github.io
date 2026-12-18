@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 
-  <!-- Google tag (gtag.js) -->
+  <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-SRD9YLBJ3N"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -13,345 +13,1042 @@
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Olivia Sandstedt — Web Designer, Developer &amp; Digital Marketer</title>
-  <meta name="description" content="Portfolio of Olivia Sandstedt, a web designer, developer and digital marketer in New York City.">
+
+  <title>Olivia Sandstedt — Web & Digital Product Designer</title>
+
+  <meta name="description" content="Olivia Sandstedt is a New York-based web and digital product designer and developer creating thoughtful websites and mobile experiences.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
 </head>
 
-<body>
+<body id="top">
 
-  <!-- =========================
-       NAVIGATION
-  ========================== -->
+  <!-- NAVIGATION -->
+
   <header class="site-header">
     <div class="container nav">
-      <a href="#top" class="nav-name">Olivia Sandstedt</a>
-      <nav class="nav-links" aria-label="Main">
+
+      <a href="#top" class="nav-name">
+        Olivia Sandstedt<span>.</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="#work">Work</a>
         <a href="#about">About</a>
+        <a href="#contact">Contact <span>↗</span></a>
       </nav>
+
     </div>
   </header>
 
+
   <main>
 
-    <!-- =========================
-         INTRO
-    ========================== -->
-    <section class="hero" id="top">
+    <!-- HERO -->
+
+    <section class="hero">
       <div class="container">
-        <p class="eyebrow">Web design · Development · Digital marketing</p>
-        <h1>Olivia<br>Sandstedt<span class="accent">.</span></h1>
+
+        <div class="hero-label">
+          <span class="status-dot"></span>
+          Designer &amp; Developer
+          <span class="hero-label-divider"></span>
+          New York City
+        </div>
+
+        <h1>
+          Thoughtful design.<br>
+          <span>Meaningful digital<br class="desktop-break"> experiences.</span>
+        </h1>
+
         <div class="hero-bottom">
+
           <p class="hero-copy">
-            I design and build websites and digital products, combining
-            creative thinking with technical development. My work spans
-            WordPress, SEO and digital marketing, and an iOS app I built
-            from scratch.
+            I'm Olivia, a web and digital product designer
+            with a hands-on approach to development.
+            I create intuitive websites and mobile experiences
+            that bring ideas to life.
           </p>
-          <a href="#work" class="btn btn-dark">View my work</a>
+
+          <a href="#work" class="hero-link">
+            Explore my work
+            <span class="circle-arrow">↓</span>
+          </a>
+
         </div>
+
+        <div class="hero-footer">
+          <span>Independent portfolio</span>
+          <span>Design · Development · Strategy</span>
+        </div>
+
       </div>
     </section>
 
 
-    <div id="work">
+    <!-- SELECTED WORK -->
 
-    <!-- =========================================================
-         PROJECT 01 — MYABROADMDS
-    ========================================================== -->
-    <section class="project" id="myabroadmds">
+    <section class="work-section" id="work">
       <div class="container">
 
-        <div class="project-head">
+        <div class="section-heading">
           <div>
-            <p class="eyebrow">01 · Website redesign</p>
-            <h2>MyAbroadMDs</h2>
+            <p class="eyebrow">01 / Portfolio</p>
+            <h2>Selected work.</h2>
           </div>
-          <p class="project-summary">
-            I manage the design, development and ongoing updates of this
-            healthcare company's WordPress site. As the business grew, I took
-            it from a dense template to custom, responsive pages, making
-            existing content easier to navigate instead of adding more.
+
+          <p class="section-description">
+            A closer look at the digital experiences
+            I've designed, developed and refined.
           </p>
         </div>
 
-        <dl class="project-meta">
-          <div><dt>Role</dt><dd>Design, development &amp; marketing</dd></div>
-          <div><dt>Platform</dt><dd>WordPress + custom HTML/CSS</dd></div>
-          <div><dt>Focus</dt><dd>UX, ecommerce, SEO</dd></div>
-        </dl>
 
-        <!-- BEFORE / AFTER -->
-        <div class="compare compare-web">
-          <figure class="compare-item">
-            <div class="frame frame-web">
-              <img src="images/MyHomeOri.jpg" alt="Original MyAbroadMDs homepage with royal blue background and dense navigation" loading="lazy">
-            </div>
-            <figcaption><strong>Before</strong> Dense layout, weak hierarchy, unclear navigation</figcaption>
-          </figure>
-          <figure class="compare-item">
-            <div class="frame frame-web frame-after">
-              <img src="images/MWP1.jpg" alt="Custom-developed MyAbroadMDs homepage" loading="lazy">
-            </div>
-            <figcaption><strong class="accent">After</strong> Custom homepage, consistent brand, clear paths to services</figcaption>
-          </figure>
-        </div>
+        <!-- PROJECT 01: MYABROADMDS -->
 
-        <!-- HIGHLIGHTS -->
-        <div class="highlights">
-          <article class="highlight">
-            <div class="frame frame-thumb">
-              <img src="images/MyPlan1.jpg" alt="Annotated homepage planning for MyAbroadMDs" loading="lazy">
-            </div>
-            <h3>Planned on paper first</h3>
-            <p>Annotated sketches mapped the homepage navigation and the membership page before building.</p>
-          </article>
-          <article class="highlight">
-            <div class="frame frame-thumb">
-              <img src="images/MyBuild3.1.jpg" alt="Later MyAbroadMDs homepage design" loading="lazy">
-            </div>
-            <h3>Simpler with every iteration</h3>
-            <p>Each homepage round organized growing content and gave visitors clearer paths to services.</p>
-          </article>
-          <article class="highlight">
-            <div class="frame frame-thumb frame-contain">
-              <img src="images/MyR1.jpg" alt="MyAbroadMDs mobile responsive design" loading="lazy">
-            </div>
-            <h3>Custom and responsive</h3>
-            <p>HTML/CSS sections built inside WordPress that work across desktop, tablet and mobile.</p>
-          </article>
-        </div>
+        <article class="project" id="myabroadmds">
 
-        <!-- FULL PROCESS (EXPANDABLE) -->
-        <details class="process">
-          <summary>See the full process</summary>
+          <div class="project-cover medical-cover">
 
-          <div class="process-step">
-            <h4><span>01</span> The first redesign</h4>
-            <p>A consistent color palette, typography, imagery and navigation created a foundation for what came next.</p>
-            <div class="gallery gallery-2">
-              <figure><div class="frame frame-web"><img src="images/MyHomeOri.jpg" alt="Original MyAbroadMDs homepage" loading="lazy"></div><figcaption>Original</figcaption></figure>
-              <figure><div class="frame frame-web"><img src="images/MyHome2.jpg" alt="First redesign of the MyAbroadMDs homepage" loading="lazy"></div><figcaption>First redesign</figcaption></figure>
+            <div class="cover-top">
+              <span>01 / Website design</span>
+              <span>MyAbroadMDs</span>
             </div>
+
+            <div class="medical-visual">
+
+              <div class="browser-mockup">
+
+                <div class="browser-bar">
+                  <div class="browser-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <span class="browser-url">
+                    myabroadmds.com
+                  </span>
+                </div>
+
+                <div class="browser-screen">
+                  <img
+                    src="images/MWP1.jpg"
+                    alt="Redesigned MyAbroadMDs homepage"
+                    loading="lazy">
+                </div>
+
+              </div>
+
+              <div class="medical-phone">
+                <img
+                  src="images/MyR1.jpg"
+                  alt="Responsive mobile website"
+                  loading="lazy">
+              </div>
+
+            </div>
+
           </div>
 
-          <div class="process-step">
-            <h4><span>02</span> Planning the structure</h4>
-            <p>I planned the next phase around clearer navigation, stronger content hierarchy and the company's expanding services.</p>
-            <div class="gallery gallery-2">
-              <figure><div class="frame frame-plan"><img src="images/MyPlan1.jpg" alt="Annotated homepage planning for MyAbroadMDs" loading="lazy"></div><figcaption>Homepage structure &amp; navigation</figcaption></figure>
-              <figure><div class="frame frame-plan"><img src="images/MyPlan2.jpg" alt="Annotated membership page planning for MyAbroadMDs" loading="lazy"></div><figcaption>Membership page</figcaption></figure>
+
+          <div class="project-info">
+
+            <div class="project-title-group">
+
+              <p class="project-category">
+                Health-tech · Website redesign
+              </p>
+
+              <h3>MyAbroadMDs</h3>
+
+              <div class="tags">
+                <span>Web design</span>
+                <span>Development</span>
+                <span>UX</span>
+                <span>SEO</span>
+              </div>
+
             </div>
+
+            <div class="project-intro">
+
+              <p>
+                Transforming a growing healthcare company's
+                website into a cohesive, responsive digital
+                experience with clearer navigation, stronger
+                visual hierarchy and more intuitive paths
+                to its services.
+              </p>
+
+              <a
+                href="https://myabroadmds.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-link">
+                Visit live website <span>↗</span>
+              </a>
+
+            </div>
+
           </div>
 
-          <div class="process-step">
-            <h4><span>03</span> Simplifying the user journey</h4>
-            <p>The biggest shift was moving from adding more content to making existing content easier to navigate.</p>
-            <div class="gallery gallery-3">
-              <figure><div class="frame frame-web"><img src="images/MyBuild1.jpg" alt="Early MyAbroadMDs homepage design" loading="lazy"></div><figcaption>Early iteration</figcaption></figure>
-              <figure><div class="frame frame-web"><img src="images/MyBuild2.1.jpg" alt="Intermediate MyAbroadMDs homepage design" loading="lazy"></div><figcaption>Expanding the experience</figcaption></figure>
-              <figure><div class="frame frame-web"><img src="images/MyBuild3.1.jpg" alt="Later MyAbroadMDs homepage design" loading="lazy"></div><figcaption>Refining the journey</figcaption></figure>
+
+          <!-- MYABROADMDS CASE STUDY -->
+
+          <details class="case-study">
+
+            <summary>
+              <span>Explore case study</span>
+              <span class="expand-icon"></span>
+            </summary>
+
+            <div class="case-content">
+
+              <div class="case-meta">
+
+                <div>
+                  <span>My role</span>
+                  <p>Design, development &amp; marketing</p>
+                </div>
+
+                <div>
+                  <span>Platform</span>
+                  <p>WordPress, HTML &amp; CSS</p>
+                </div>
+
+                <div>
+                  <span>Focus</span>
+                  <p>UX, ecommerce &amp; SEO</p>
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">The challenge</p>
+
+                <h4>Creating clarity from complexity.</h4>
+
+                <p>
+                  As MyAbroadMDs expanded its services,
+                  the existing website became increasingly
+                  difficult to navigate. My goal was to
+                  reorganize the experience, establish a
+                  consistent visual identity and help visitors
+                  find relevant information more easily.
+                </p>
+
+                <div class="comparison-grid">
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img
+                        src="images/MyHomeOri.jpg"
+                        alt="Original MyAbroadMDs website"
+                        loading="lazy">
+                    </div>
+                    <figcaption>
+                      <strong>Before</strong>
+                      Original template and dense navigation
+                    </figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img
+                        src="images/MWP1.jpg"
+                        alt="Redesigned MyAbroadMDs website"
+                        loading="lazy">
+                    </div>
+                    <figcaption>
+                      <strong>After</strong>
+                      Custom design and clearer hierarchy
+                    </figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">01 / Foundation</p>
+
+                <h4>Establishing a visual identity.</h4>
+
+                <p>
+                  The first redesign introduced consistent
+                  typography, colors, imagery and navigation,
+                  establishing a foundation for the website's
+                  continued development.
+                </p>
+
+                <div class="comparison-grid">
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MyHomeOri.jpg"
+                        alt="Original homepage"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Original homepage</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MyHome2.jpg"
+                        alt="First homepage redesign"
+                        loading="lazy">
+                    </div>
+                    <figcaption>First redesign</figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">02 / Planning</p>
+
+                <h4>Designing the structure first.</h4>
+
+                <p>
+                  Annotated sketches helped map the homepage,
+                  navigation and membership experience before
+                  moving into development.
+                </p>
+
+                <div class="comparison-grid">
+
+                  <figure>
+                    <div class="image-frame contain-frame">
+                      <img src="images/MyPlan1.jpg"
+                        alt="Homepage planning sketches"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Homepage planning</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame contain-frame">
+                      <img src="images/MyPlan2.jpg"
+                        alt="Membership page planning"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Membership page planning</figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">03 / Iteration</p>
+
+                <h4>Refining the user journey.</h4>
+
+                <p>
+                  Each design iteration focused on simplifying
+                  the experience rather than adding more content.
+                  Navigation, page structure and calls to action
+                  evolved alongside the company's services.
+                </p>
+
+                <div class="gallery-grid">
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MyBuild1.jpg"
+                        alt="Early homepage iteration"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Early iteration</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MyBuild2.1.jpg"
+                        alt="Intermediate homepage iteration"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Expanding the experience</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MyBuild3.1.jpg"
+                        alt="Refined homepage iteration"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Refining the journey</figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">04 / Development</p>
+
+                <h4>Moving beyond the template.</h4>
+
+                <p>
+                  Custom HTML and CSS sections built within
+                  WordPress gave me greater control over
+                  layouts, responsiveness and visual consistency
+                  across the website.
+                </p>
+
+                <div class="gallery-grid">
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MWP1.jpg"
+                        alt="Custom homepage"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Homepage</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MWP2.jpg"
+                        alt="Custom membership page"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Memberships</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame web-frame">
+                      <img src="images/MWP3.jpg"
+                        alt="Enterprise solutions page"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Enterprise solutions</figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">05 / Responsiveness</p>
+
+                <h4>Designed for every screen.</h4>
+
+                <p>
+                  The experience adapts across desktop,
+                  tablet and mobile while maintaining
+                  readability, consistent navigation and
+                  a cohesive visual identity.
+                </p>
+
+                <div class="comparison-grid">
+
+                  <figure>
+                    <div class="image-frame device-frame">
+                      <img src="images/MyR1.jpg"
+                        alt="Mobile website design"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Mobile experience</figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="image-frame device-frame">
+                      <img src="images/MyR2.jpg"
+                        alt="Tablet website design"
+                        loading="lazy">
+                    </div>
+                    <figcaption>Tablet experience</figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-conclusion">
+
+                <p class="eyebrow">The outcome</p>
+
+                <h4>A more cohesive digital experience.</h4>
+
+                <p>
+                  A custom, responsive website with a
+                  clearer content structure, more consistent
+                  branding and an adaptable foundation for
+                  the company's expanding services.
+                </p>
+
+              </div>
+
             </div>
+
+          </details>
+
+        </article>
+
+
+        <!-- PROJECT 02: SIP SOBER -->
+
+        <article class="project" id="sip-sober">
+
+          <div class="project-cover sober-cover">
+
+            <div class="cover-top">
+              <span>02 / Digital product</span>
+              <span>Sip Sober</span>
+            </div>
+
+            <div class="sober-visual">
+
+              <div class="app-phone phone-left">
+                <img
+                  src="images/SSFinal2.jpg"
+                  alt="Sip Sober map experience"
+                  loading="lazy">
+              </div>
+
+              <div class="app-phone phone-center">
+                <img
+                  src="images/SSFinal1.jpg"
+                  alt="Sip Sober Discover screen"
+                  loading="lazy">
+              </div>
+
+              <div class="app-phone phone-right">
+                <img
+                  src="images/SSFinal3.jpg"
+                  alt="Sip Sober profile experience"
+                  loading="lazy">
+              </div>
+
+            </div>
+
           </div>
 
-          <div class="process-step">
-            <h4><span>04</span> Going beyond the template</h4>
-            <p>Custom HTML and CSS sections gave me more control over the design and kept the experience consistent across new services.</p>
-            <div class="gallery gallery-3">
-              <figure><div class="frame frame-web"><img src="images/MWP1.jpg" alt="Custom-developed MyAbroadMDs homepage" loading="lazy"></div><figcaption>Homepage</figcaption></figure>
-              <figure><div class="frame frame-web"><img src="images/MWP2.jpg" alt="Custom MyAbroadMDs memberships page" loading="lazy"></div><figcaption>Memberships</figcaption></figure>
-              <figure><div class="frame frame-web"><img src="images/MWP3.jpg" alt="Custom MyAbroadMDs enterprise solutions page" loading="lazy"></div><figcaption>Enterprise solutions</figcaption></figure>
+
+          <div class="project-info">
+
+            <div class="project-title-group">
+
+              <p class="project-category">
+                Consumer app · Founder
+              </p>
+
+              <h3>Sip Sober</h3>
+
+              <div class="tags">
+                <span>Product design</span>
+                <span>UX/UI</span>
+                <span>SwiftUI</span>
+                <span>Firebase</span>
+              </div>
+
             </div>
+
+            <div class="project-intro">
+
+              <p>
+                An independently designed and developed
+                iOS app that makes discovering zero-proof
+                drinks and venues in New York City easier.
+                Built from concept to launch.
+              </p>
+
+              <span class="launch-status">
+                <span class="status-dot"></span>
+                Available on the App Store
+              </span>
+
+            </div>
+
           </div>
 
-          <div class="process-step">
-            <h4><span>05</span> Designed across devices</h4>
-            <p>Layouts adapted for tablet and mobile, keeping content readable and navigation consistent.</p>
-            <div class="gallery gallery-2">
-              <figure><div class="frame frame-device"><img src="images/MyR1.jpg" alt="MyAbroadMDs mobile responsive design" loading="lazy"></div><figcaption>Mobile</figcaption></figure>
-              <figure><div class="frame frame-device"><img src="images/MyR2.jpg" alt="MyAbroadMDs tablet responsive design" loading="lazy"></div><figcaption>Tablet</figcaption></figure>
+
+          <!-- SIP SOBER CASE STUDY -->
+
+          <details class="case-study">
+
+            <summary>
+              <span>Explore case study</span>
+              <span class="expand-icon"></span>
+            </summary>
+
+            <div class="case-content">
+
+              <div class="case-meta">
+
+                <div>
+                  <span>My role</span>
+                  <p>Founder, designer &amp; developer</p>
+                </div>
+
+                <div>
+                  <span>Platform</span>
+                  <p>iOS, SwiftUI &amp; Firebase</p>
+                </div>
+
+                <div>
+                  <span>Focus</span>
+                  <p>Discovery, navigation &amp; identity</p>
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">The concept</p>
+
+                <h4>Making zero-proof discovery easier.</h4>
+
+                <p>
+                  Finding places that offer thoughtful
+                  non-alcoholic drinks often requires
+                  searching through individual menus.
+                  Sip Sober brings venue discovery, drink
+                  options and curated recommendations
+                  into one mobile experience.
+                </p>
+
+                <div class="comparison-grid">
+
+                  <figure>
+                    <div class="phone-gallery light-gallery">
+                      <img src="images/SSB1.jpg"
+                        alt="Early Home screen"
+                        loading="lazy">
+                      <img src="images/SSB2.jpg"
+                        alt="Early Map screen"
+                        loading="lazy">
+                      <img src="images/SSB3.jpg"
+                        alt="Early Favorites screen"
+                        loading="lazy">
+                    </div>
+                    <figcaption>
+                      <strong>Before</strong>
+                      First native app experience
+                    </figcaption>
+                  </figure>
+
+                  <figure>
+                    <div class="phone-gallery dark-gallery">
+                      <img src="images/SSFinal1.jpg"
+                        alt="Current Discover screen"
+                        loading="lazy">
+                      <img src="images/SSFinal2.jpg"
+                        alt="Current Map screen"
+                        loading="lazy">
+                      <img src="images/SSFinal3.jpg"
+                        alt="Current Profile screen"
+                        loading="lazy">
+                    </div>
+                    <figcaption>
+                      <strong>After</strong>
+                      Refined product experience
+                    </figcaption>
+                  </figure>
+
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">01 / Prototype</p>
+
+                <h4>Starting with a simple idea.</h4>
+
+                <p>
+                  Sip Sober began as a browser-based map
+                  focused on finding venues with zero-proof
+                  options. The prototype established the core
+                  discovery experience before development
+                  of the native iOS app.
+                </p>
+
+                <div class="prototype-frame">
+                  <img src="images/SSProto.jpg"
+                    alt="Original browser-based Sip Sober map"
+                    loading="lazy">
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">02 / Product structure</p>
+
+                <h4>Designing beyond the map.</h4>
+
+                <p>
+                  The original Home screen evolved into
+                  Discover, introducing more ways to explore.
+                  Favorites expanded into Profile, bringing
+                  saved venues and account features together.
+                </p>
+
+                <div class="phone-gallery large-gallery light-gallery">
+                  <img src="images/SSAfter1.jpg"
+                    alt="Updated Discover screen"
+                    loading="lazy">
+                  <img src="images/SSAfter2.jpg"
+                    alt="Updated Map screen"
+                    loading="lazy">
+                  <img src="images/SSAfter3.jpg"
+                    alt="Updated Profile screen"
+                    loading="lazy">
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">03 / Visual identity</p>
+
+                <h4>Creating a cohesive product.</h4>
+
+                <p>
+                  A refined navy palette, consistent cards,
+                  typography and navigation created a
+                  stronger visual identity across the
+                  entire app.
+                </p>
+
+                <div class="phone-gallery large-gallery dark-gallery">
+                  <img src="images/SSVis1.jpg"
+                    alt="Early navy Discover design"
+                    loading="lazy">
+                  <img src="images/SSVis2.jpg"
+                    alt="Early navy Map design"
+                    loading="lazy">
+                  <img src="images/SSVis3.jpg"
+                    alt="Early navy Profile design"
+                    loading="lazy">
+                </div>
+
+              </div>
+
+
+              <div class="case-section">
+
+                <p class="eyebrow">04 / Final experience</p>
+
+                <h4>Three connected experiences.</h4>
+
+                <div class="feature-grid">
+
+                  <div>
+                    <span>01</span>
+                    <h5>Discover</h5>
+                    <p>
+                      Explore drink categories, venues
+                      and curated editorial guides.
+                    </p>
+                  </div>
+
+                  <div>
+                    <span>02</span>
+                    <h5>Map</h5>
+                    <p>
+                      Find venues through interactive
+                      maps, filters and venue details.
+                    </p>
+                  </div>
+
+                  <div>
+                    <span>03</span>
+                    <h5>Profile</h5>
+                    <p>
+                      Access saved places and personal
+                      account features in one location.
+                    </p>
+                  </div>
+
+                </div>
+
+                <div class="phone-gallery large-gallery dark-gallery">
+                  <img src="images/SSFinal1.jpg"
+                    alt="Final Discover experience"
+                    loading="lazy">
+                  <img src="images/SSFinal2.jpg"
+                    alt="Final Map experience"
+                    loading="lazy">
+                  <img src="images/SSFinal3.jpg"
+                    alt="Final Profile experience"
+                    loading="lazy">
+                </div>
+
+              </div>
+
+
+              <div class="case-conclusion">
+
+                <p class="eyebrow">The outcome</p>
+
+                <h4>From concept to the App Store.</h4>
+
+                <p>
+                  A launched native iOS app that brings
+                  together product strategy, visual design,
+                  responsive interfaces and hands-on
+                  technical development.
+                </p>
+
+              </div>
+
             </div>
-          </div>
-        </details>
+
+          </details>
+
+        </article>
 
       </div>
     </section>
 
 
-    <!-- =========================================================
-         PROJECT 02 — SIP SOBER
-    ========================================================== -->
-    <section class="project project-alt" id="sip-sober">
+    <!-- ABOUT -->
+
+    <section class="about-section" id="about">
       <div class="container">
 
-        <div class="project-head">
-          <div>
-            <p class="eyebrow">02 · iOS app · Founder</p>
-            <h2>Sip Sober</h2>
-          </div>
-          <p class="project-summary">
-            A consumer iOS app for discovering zero-proof drinks and venues in
-            New York City. I led it from concept through design and development,
-            building it in SwiftUI and Firebase, from a browser map prototype
-            to a native app.
-          </p>
-        </div>
+        <p class="eyebrow">02 / About me</p>
 
-        <dl class="project-meta">
-          <div><dt>Role</dt><dd>Product, UX &amp; iOS development</dd></div>
-          <div><dt>Built with</dt><dd>SwiftUI, Firebase</dd></div>
-          <div><dt>Focus</dt><dd>Discovery, navigation, visual identity</dd></div>
-        </dl>
+        <div class="about-grid">
 
-        <!-- BEFORE / AFTER -->
-        <div class="compare">
-          <figure class="compare-item">
-            <div class="phones">
-              <img src="images/SSB1.jpg" alt="Early Sip Sober Home screen" loading="lazy">
-              <img src="images/SSB2.jpg" alt="Early Sip Sober Map screen" loading="lazy">
-              <img src="images/SSB3.jpg" alt="Early Sip Sober Favorites screen" loading="lazy">
-            </div>
-            <figcaption><strong>Before</strong> First native version: Home, Map, Favorites</figcaption>
-          </figure>
-          <figure class="compare-item">
-            <div class="phones phones-after">
-              <img src="images/SSFinal1.jpg" alt="Current Sip Sober Discover screen" loading="lazy">
-              <img src="images/SSFinal2.jpg" alt="Current Sip Sober Map screen" loading="lazy">
-              <img src="images/SSFinal3.jpg" alt="Current Sip Sober Profile and saved places screen" loading="lazy">
-            </div>
-            <figcaption><strong class="accent">After</strong> Current app: Discover, Map, Profile</figcaption>
-          </figure>
-        </div>
+          <div class="about-heading">
 
-        <!-- HIGHLIGHTS -->
-        <div class="highlights">
-          <article class="highlight highlight-text">
-            <span class="highlight-tag">Discover</span>
-            <h3>More ways to find drinks</h3>
-            <p>Home became Discover, with drink categories and curated guides beyond the map.</p>
-          </article>
-          <article class="highlight highlight-text">
-            <span class="highlight-tag">Map</span>
-            <h3>Easier exploring</h3>
-            <p>Filters, venue details and map interactions make it easier to narrow down where to go.</p>
-          </article>
-          <article class="highlight highlight-text">
-            <span class="highlight-tag">Profile</span>
-            <h3>Saved in one place</h3>
-            <p>Favorites grew into Profile, bringing saved venues and account features together.</p>
-          </article>
-        </div>
+            <h2>
+              Creative thinking.<br>
+              <span>Hands-on building.</span>
+            </h2>
 
-        <!-- FULL PROCESS (EXPANDABLE) -->
-        <details class="process">
-          <summary>See the full process</summary>
-
-          <div class="process-step">
-            <h4><span>01</span> From prototype to iOS app</h4>
-            <p>Sip Sober began as a browser-based map. It validated the core idea and showed the need for a native app with filters, saved places and discovery beyond the map.</p>
-            <div class="phones phones-single">
-              <img src="images/SSProto.jpg" alt="Early Sip Sober browser-based map prototype" loading="lazy">
-            </div>
           </div>
 
-          <div class="process-step">
-            <h4><span>02</span> Rethinking the app structure</h4>
-            <p>Home evolved into Discover, Favorites expanded into Profile with saved places, and the Map stayed central.</p>
-            <div class="phones">
-              <img src="images/SSAfter1.jpg" alt="Updated Sip Sober Discover screen" loading="lazy">
-              <img src="images/SSAfter2.jpg" alt="Updated Sip Sober Map screen" loading="lazy">
-              <img src="images/SSAfter3.jpg" alt="Updated Sip Sober Profile and saved places screen" loading="lazy">
-            </div>
+          <div class="about-copy">
+
+            <p>
+              I'm Olivia Sandstedt, a New York-based
+              designer and developer interested in the
+              intersection of design, technology and
+              everyday experiences.
+            </p>
+
+            <p>
+              My professional experience at MyAbroadMDs
+              spans website design, development, SEO and
+              digital marketing. I also independently
+              designed, developed and launched Sip Sober,
+              taking the product from an initial idea
+              to a native iOS app.
+            </p>
+
+            <p>
+              I enjoy turning complex information into
+              clear, intuitive experiences and bringing
+              designs to life through development.
+            </p>
+
           </div>
 
-          <div class="process-step">
-            <h4><span>03</span> A stronger visual identity</h4>
-            <p>A dark navy interface with updated cards, navigation, typography and selected states made Discover, Map and Profile feel like one app.</p>
-            <div class="phones">
-              <img src="images/SSVis1.jpg" alt="Early navy Sip Sober Discover design" loading="lazy">
-              <img src="images/SSVis2.jpg" alt="Early navy Sip Sober Map design" loading="lazy">
-              <img src="images/SSVis3.jpg" alt="Early navy Sip Sober Profile and saved design" loading="lazy">
-            </div>
-          </div>
-        </details>
-
-      </div>
-    </section>
-
-    </div>
-
-
-    <!-- =========================
-         ABOUT
-    ========================== -->
-    <section class="about" id="about">
-      <div class="container about-grid">
-        <div>
-          <h2>About</h2>
-          <p>
-            I'm the Digital Marketing &amp; Web Specialist at MyAbroadMDs, a
-            health-tech startup in NYC, where I run the website end to end:
-            design, development, SEO and marketing.
-          </p>
-          <p>
-            Outside of work I build my own products. Sip Sober, my iOS app for
-            finding zero-proof drinks in New York, is the biggest so far.
-          </p>
         </div>
-        <div class="skills">
-          <div>
+
+
+        <div class="skills-grid">
+
+          <div class="skill-column">
+            <span class="skill-number">01</span>
             <h3>Design</h3>
-            <ul><li>UX &amp; user journeys</li><li>Responsive web design</li><li>Visual identity</li><li>Prototyping</li></ul>
+            <ul>
+              <li>Responsive web design</li>
+              <li>UX &amp; user journeys</li>
+              <li>Interface design</li>
+              <li>Visual identity</li>
+              <li>Prototyping</li>
+            </ul>
           </div>
-          <div>
-            <h3>Build</h3>
-            <ul><li>WordPress</li><li>HTML &amp; CSS</li><li>SwiftUI</li><li>Firebase</li></ul>
+
+          <div class="skill-column">
+            <span class="skill-number">02</span>
+            <h3>Development</h3>
+            <ul>
+              <li>HTML &amp; CSS</li>
+              <li>WordPress</li>
+              <li>SwiftUI</li>
+              <li>Firebase</li>
+              <li>GitHub</li>
+            </ul>
           </div>
-          <div>
-            <h3>Grow</h3>
-            <ul><li>SEO</li><li>Digital marketing</li><li>Ecommerce</li></ul>
+
+          <div class="skill-column">
+            <span class="skill-number">03</span>
+            <h3>Digital strategy</h3>
+            <ul>
+              <li>Search engine optimization</li>
+              <li>Google Analytics</li>
+              <li>Digital marketing</li>
+              <li>Content strategy</li>
+              <li>Ecommerce</li>
+            </ul>
           </div>
+
         </div>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-section" id="contact">
+      <div class="container">
+
+        <p class="eyebrow">03 / Get in touch</p>
+
+        <div class="contact-grid">
+
+          <div>
+
+            <h2>Let's create<br>something great.</h2>
+
+            <p>
+              Interested in design, development
+              or new opportunities? Let's connect.
+            </p>
+
+          </div>
+
+          <div class="contact-links">
+
+            <a
+              href="https://github.com/osandss"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>GitHub</span>
+              <span>↗</span>
+            </a>
+
+            <a href="#work">
+              <span>Explore my work</span>
+              <span>↗</span>
+            </a>
+
+            <a href="#top">
+              <span>Back to top</span>
+              <span>↑</span>
+            </a>
+
+          </div>
+
+        </div>
+
       </div>
     </section>
 
   </main>
 
+
+  <!-- FOOTER -->
+
   <footer class="site-footer">
     <div class="container footer-row">
+
       <span>© 2026 Olivia Sandstedt</span>
+
+      <span>Designed &amp; built by Olivia.</span>
+
       <span>New York, NY</span>
+
     </div>
   </footer>
 
 
-  <!-- =========================
-       SCROLL REVEAL
-  ========================== -->
+  <!-- SCROLL ANIMATIONS -->
+
   <script>
+
     document.addEventListener("DOMContentLoaded", function () {
-      const items = document.querySelectorAll(
-        ".project-head, .project-meta, .compare-item, .highlight, .process, .result, .about-grid > *, .contact .container"
-      );
-      items.forEach((el) => el.classList.add("reveal"));
 
-      const observer = new IntersectionObserver((entries, obs) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-visible");
-            obs.unobserve(entry.target);
+      const reducedMotion = window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+      ).matches;
+
+      if (
+        !reducedMotion &&
+        "IntersectionObserver" in window
+      ) {
+
+        const elements = document.querySelectorAll(
+          ".section-heading, .project-cover, .project-info, .about-grid, .skills-grid, .contact-grid"
+        );
+
+        const observer = new IntersectionObserver(
+          function (entries) {
+
+            entries.forEach(function (entry) {
+
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                observer.unobserve(entry.target);
+              }
+
+            });
+
+          },
+          {
+            threshold: 0.08
           }
-        });
-      }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+        );
 
-      items.forEach((el) => observer.observe(el));
+        elements.forEach(function (element) {
+          element.classList.add("reveal");
+          observer.observe(element);
+        });
+
+      }
+
+      const navigationLinks = document.querySelectorAll(
+        ".nav-links a"
+      );
+
+      navigationLinks.forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+          navigationLinks.forEach(function (item) {
+            item.classList.remove("active");
+          });
+
+          link.classList.add("active");
+
+        });
+
+      });
+
     });
+
   </script>
 
 </body>
