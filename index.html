@@ -39,8 +39,8 @@
       </a>
 
       <nav class="nav-links" aria-label="Main navigation">
-        <a href="#work">Work</a>
         <a href="#about">About</a>
+        <a href="#work">Work</a>
         <a href="#contact">Contact <span>↗</span></a>
       </nav>
 
@@ -50,46 +50,82 @@
 
   <main>
 
-    <!-- HERO -->
+    
+<!-- 01 / ABOUT ME -->
 
-    <section class="hero">
-      <div class="container">
+<section class="intro-section" id="about">
+  <div class="container">
 
-        <div class="hero-label">
+    <p class="eyebrow">01 / About me</p>
+
+    <div class="intro-grid">
+
+      <div class="intro-heading">
+
+        <h1>Olivia Sandstedt<span>.</span></h1>
+
+        <h2>Web &amp; digital product designer.</h2>
+
+        <div class="intro-location">
           <span class="status-dot"></span>
-          Designer &amp; Developer
-          <span class="hero-label-divider"></span>
           New York City
         </div>
 
-        <h1>
-          Thoughtful design.<br>
-          <span>Meaningful digital<br class="desktop-break"> experiences.</span>
-        </h1>
+      </div>
 
-        <div class="hero-bottom">
+      <div class="intro-copy">
 
-          <p class="hero-copy">
-            I'm Olivia, a web and digital product designer
-            with a hands-on approach to development.
-            I create intuitive websites and mobile experiences
-            that bring ideas to life.
-          </p>
+        <p>
+          I design and build intuitive websites and digital
+          products, combining visual design, user experience
+          and hands-on development.
+        </p>
 
-          <a href="#work" class="hero-link">
-            Explore my work
-            <span class="circle-arrow">↓</span>
-          </a>
+        <p>
+          My experience spans website design and development
+          at MyAbroadMDs and independently designing,
+          developing and launching Sip Sober for iOS.
+        </p>
 
-        </div>
-
-        <div class="hero-footer">
-          <span>Independent portfolio</span>
-          <span>Design · Development · Strategy</span>
-        </div>
+        <a href="#work" class="intro-link">
+          Explore my work <span>↓</span>
+        </a>
 
       </div>
-    </section>
+
+    </div>
+
+    <div class="intro-skills">
+
+      <div class="intro-skill">
+        <h3>Design</h3>
+        <p>
+          Responsive web design · UX/UI ·
+          Visual identity · Prototyping
+        </p>
+      </div>
+
+      <div class="intro-skill">
+        <h3>Development</h3>
+        <p>
+          HTML &amp; CSS · WordPress ·
+          SwiftUI · Firebase · GitHub
+        </p>
+      </div>
+
+      <div class="intro-skill">
+        <h3>Digital strategy</h3>
+        <p>
+          SEO · Google Analytics ·
+          Digital marketing · Content strategy
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
 
 
     <!-- SELECTED WORK -->
@@ -99,7 +135,7 @@
 
         <div class="section-heading">
           <div>
-            <p class="eyebrow">01 / Portfolio</p>
+            <p class="eyebrow">02 / Portfolio</p>
             <h2>Selected work.</h2>
           </div>
 
@@ -829,97 +865,6 @@
     </section>
 
 
-    <!-- ABOUT -->
-
-    <section class="about-section" id="about">
-      <div class="container">
-
-        <p class="eyebrow">02 / About me</p>
-
-        <div class="about-grid">
-
-          <div class="about-heading">
-
-            <h2>
-              Creative thinking.<br>
-              <span>Hands-on building.</span>
-            </h2>
-
-          </div>
-
-          <div class="about-copy">
-
-            <p>
-              I'm Olivia Sandstedt, a New York-based
-              designer and developer interested in the
-              intersection of design, technology and
-              everyday experiences.
-            </p>
-
-            <p>
-              My professional experience at MyAbroadMDs
-              spans website design, development, SEO and
-              digital marketing. I also independently
-              designed, developed and launched Sip Sober,
-              taking the product from an initial idea
-              to a native iOS app.
-            </p>
-
-            <p>
-              I enjoy turning complex information into
-              clear, intuitive experiences and bringing
-              designs to life through development.
-            </p>
-
-          </div>
-
-        </div>
-
-
-        <div class="skills-grid">
-
-          <div class="skill-column">
-            <span class="skill-number">01</span>
-            <h3>Design</h3>
-            <ul>
-              <li>Responsive web design</li>
-              <li>UX &amp; user journeys</li>
-              <li>Interface design</li>
-              <li>Visual identity</li>
-              <li>Prototyping</li>
-            </ul>
-          </div>
-
-          <div class="skill-column">
-            <span class="skill-number">02</span>
-            <h3>Development</h3>
-            <ul>
-              <li>HTML &amp; CSS</li>
-              <li>WordPress</li>
-              <li>SwiftUI</li>
-              <li>Firebase</li>
-              <li>GitHub</li>
-            </ul>
-          </div>
-
-          <div class="skill-column">
-            <span class="skill-number">03</span>
-            <h3>Digital strategy</h3>
-            <ul>
-              <li>Search engine optimization</li>
-              <li>Google Analytics</li>
-              <li>Digital marketing</li>
-              <li>Content strategy</li>
-              <li>Ecommerce</li>
-            </ul>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-
     <!-- CONTACT -->
 
     <section class="contact-section" id="contact">
@@ -931,11 +876,11 @@
 
           <div>
 
-            <h2>Let's create<br>something great.</h2>
-
+            <h2>Let's connect.</h2>
+            
             <p>
-              Interested in design, development
-              or new opportunities? Let's connect.
+              Open to new opportunities in web design,
+              digital product design and development.
             </p>
 
           </div>
@@ -1001,7 +946,7 @@
       ) {
 
         const elements = document.querySelectorAll(
-          ".section-heading, .project-cover, .project-info, .about-grid, .skills-grid, .contact-grid"
+          ".section-heading, .project-cover, .project-info, .contact-grid"
         );
 
         const observer = new IntersectionObserver(
