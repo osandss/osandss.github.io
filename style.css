@@ -399,39 +399,42 @@ article[id] {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 24px;
-  padding-top: 42px;
-  padding: 42px 16px 12px;
+  gap: 4%;
+  padding: 65px 24px 24px;
 }
 
 .app-phone {
-  width: 15%;
-  padding: 5px;
+  width: 19%;
+  max-width: 190px;
+  padding: 0;
+  background: transparent;
+  border: none;
+  border-radius: 24px;
   overflow: hidden;
-  border: 1px solid #51566e;
-  border-radius: 18px;
-  background: #111322;
-  box-shadow: 0 25px 45px rgba(0, 0, 0, .28);
-  transition: transform .6s cubic-bezier(.2, .7, .3, 1);
-  max-width: 135px;
+  box-shadow: none;
+  transition: transform .4s ease;
 }
 
 .app-phone img {
-  border-radius: 13px;
-  max-height: min(29vw, 310px);
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  max-height: none;
   object-fit: contain;
+  border-radius: 24px;
 }
 
 .phone-left,
 .phone-right {
-  margin-top: 12px;
+  margin-top: 24px;
 }
 
 .phone-center {
   position: relative;
   z-index: 2;
-  width: 16%;
-  max-width: 145px;
+  width: 21%;
+  max-width: 210px;
 }
 
 .sober-cover:hover .phone-center {
