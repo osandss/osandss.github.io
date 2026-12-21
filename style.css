@@ -739,7 +739,9 @@ figcaption strong {
   padding: 20px;
   border-radius: 10px;
   max-width: 390px;
+  aspect-ratio: 1.48 / 1;
   margin: 0 auto;
+  overflow: hidden;
 }
 
 .phone-gallery img {
@@ -757,6 +759,11 @@ figcaption strong {
 
 .dark-gallery {
   background: #202337;
+}
+
+.comparison-grid .dark-gallery img {
+  transform: scale(1.35);
+  box-shadow: none;
 }
 
 .large-gallery {
